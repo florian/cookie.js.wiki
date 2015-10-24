@@ -1,5 +1,16 @@
 # cookie.js changelog
 
+## 2015
+
+**Sa Oct 24 / v1.1.0**
+
+Published v1.1.0
+
+- Clearer `encode` / `decode` functions that are easier to change from outside of the library
+- `cookie.setDefault` method
+
+## 2012
+
 **Sun Dec 09**
 
 - Replaced [QUnit](http://qunitjs.com/) with [Mocha](http://visionmedia.github.com/mocha) and [Chai](http://chaijs.com/).
