@@ -1,5 +1,10 @@
 # cookie.js changelog
 
+## 2016
+**Fr May 6 / v1.2.0**
+
+- Added `cookie.removeSpecific`
+
 ## 2015
 
 **Sa Oct 24 / v1.1.0**
